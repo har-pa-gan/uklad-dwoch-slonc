@@ -10,6 +10,7 @@
     "minimum": "11",
     "verified": "13"
   },
+  "download": "https://github.com/har-pa-gan/uklad-dwoch-slonc/raw/refs/heads/main/uklad-dwoch-slonc.zip",
   "scripts": ["./scripts/bundle.js"],
   "styles": ["./styles/style.css"],
   "esmodules": [],
