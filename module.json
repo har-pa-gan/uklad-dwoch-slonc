@@ -1,0 +1,17 @@
+{
+  "id": "uklad-dwoch-slonc",
+  "title": "Układ Dwóch Słońc — Kartograf Dzikiej Przestrzeni",
+  "description": "Interaktywna mapa układu planetarnego (orbity, słońca, sfery kryształowe, mgławice i trasy lotu) do śledzenia na żywo. Mistrz Gry steruje wszystkim z jednego panelu; gracze widzą mapę na bieżąco, w tym samym oknie gry.",
+  "version": "1.0.0",
+  "authors": [
+    { "name": "Zbudowane wspólnie z Claude" }
+  ],
+  "compatibility": {
+    "minimum": "11",
+    "verified": "13"
+  },
+  "scripts": ["scripts/bundle.js"],
+  "styles": ["styles/style.css"],
+  "esmodules": [],
+  "languages": []
+}
