@@ -10,8 +10,8 @@
     "minimum": "11",
     "verified": "13"
   },
-  "scripts": ["scripts/bundle.js"],
-  "styles": ["styles/style.css"],
+  "scripts": ["./scripts/bundle.js"],
+  "styles": ["./styles/style.css"],
   "esmodules": [],
   "languages": []
 }
